@@ -109,7 +109,7 @@ For the visualization, we reused the Assignment 2 code in Posit Cloud, following
 
 <div style="width:100%; height:70vh;">
   <iframe
-    src="{{ '/assets/images/maps/interactive_map.html' | relative_url }}"
+    src="{{ '/assets/images/maps/interactive_map3.html' | relative_url }}"
     title="Interactive map of the 1943 Ypsilanti City Directory"
     style="width:100%; height:100%; border:0;"
     loading="lazy">
