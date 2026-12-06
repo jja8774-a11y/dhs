@@ -106,7 +106,7 @@ For the visualization, we reused the Assignment 2 code in Posit Cloud, following
 
 <div style="width:100%; height:70vh;">
   <iframe
-    src="{{ '/assets/Maps/interactive_map.html' | relative_url }}"
+    src="{{ '/assets/Maps/interactive_map2.html' | relative_url }}"
     title="Interactive map of the 1943 Ypsilanti City Directory"
     style="width:100%; height:100%; border:0;"
     loading="lazy">
@@ -253,4 +253,3 @@ The 15 table headings provided with this prompt are shown in Table 1.
 
 ---
 
-**Ready For Grading**
