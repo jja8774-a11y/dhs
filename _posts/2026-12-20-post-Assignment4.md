@@ -4,7 +4,7 @@ categories:
   - Blog
 header:
   teaser: 
-tags:
+tags: /assets/images/vina.jpeg
   - assignment
 ---
 
