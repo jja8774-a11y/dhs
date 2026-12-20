@@ -3,8 +3,8 @@ title: "Assignment 4"
 categories:
   - Blog
 header:
-  teaser: 
-tags: /assets/images/vina.jpeg
+  teaser: /assets/images/vina.jpeg
+tags: 
   - assignment
 ---
 
