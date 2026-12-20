@@ -37,7 +37,7 @@ The data on GeoNames is still outdated, so the population information on the map
 
 # Prompting the Map
 
-Muehlenhaus (2026) describes prompt cartography as designing web maps "through structured natural-language directives" instead of code, and argues that it "does not replace cartographic judgment; it relocates it" (p. 5). Before writing any map prompt, I wrote a short brief following the format of his Figure 1.4 (p. 12): the purpose of the map, its audience, and what readers should remember. My audience was a general reader who does not know Chile, Spanish, or Mapudungun, and Muehlenhaus is clear that "audience is not optional" (p. 14). I also set up the project with a long first prompt that gave Claude a role and its limits, which works like what he calls a system prompt, one that "establishes the LLM's worldview and boundaries" (p. 21). Then, I wrote my first map prompt using his CRAFT checklist of Context, Role, Audience, Format, and Tone (p. 24):
+Muehlenhaus (2026) describes prompt cartography as designing web maps "through structured natural-language directives" instead of code, and argues that it "does not replace cartographic judgment; it relocates it" (p. 5). I also set up the project with a long first prompt that gave Claude a role and its limits, which works like what he calls a system prompt, one that "establishes the LLM's worldview and boundaries" (p. 21). Then, I wrote my first map prompt using his CRAFT checklist of Context, Role, Audience, Format, and Tone (p. 24):
 
 ```
 Context: I'm mapping where the names of Chile's towns come from linguistically.
@@ -91,9 +91,9 @@ In the far north, 61% of the names come from Aymara, Quechua, or other Indigenou
 
 Prompting might have made coding easier, but I would not have understood how to do it without the first assignment. The R notebooks we used earlier in the course without LLMs gave me a head start in making prompting easier because I can read my work. Even if the hard part of coding or learning how to code was gone, it was difficult to decide the focus of the project and review the results of the LLM. Gandhi states this too in his article: "you need to spend most of your time validating the results" (section 2.5), and I found this was even more true for the labels than for the map. Claude also brought knowledge I did not have, but its first guesses did not always match my research. For example, it labelled Coquimbo and Illapel as Quechua until the Valenzuela glossary said Mapudungun.
 
-Looking back at my prompts, many of them had what Muehlenhaus would call vibes rather than guardrails (pp. 8–9). Short prompts like "this does not seem to work" worked, but they left many design choices to Claude. Muehlenhaus writes that "Delegation does not absolve responsibility. It relocates it" (p. 12). This notion is also supported by my own process.
+Looking back at my prompts, many of them had what Muehlenhaus would call vibes rather than guardrails (pp. 8–9). Short prompts like "this does not seem to work" worked, but they left many design choices to Claude.
 
-For someone interested in the geographic side of the humanities, this map shows how place names keep a record of who lived in a territory and who later named it. As someone interested in the history of colonization and displacement, I see it as a map of power as much as of language. In order to make a map that’s truly accurate and does justice to the history of Indigenous peoples in the country, I would also add a dataset beyond GeoNames, such as census data on Indigenous identity by *comuna*, to compare with where Indigenous people live today.
+ As someone interested in the history of colonization and displacement, I see it as a map of power as much as of language. In order to make a map that’s truly accurate and does justice to the history of Indigenous peoples in the country, I would also add a dataset beyond GeoNames, such as census data on Indigenous identity by *comuna*, to compare with where Indigenous people live today.
 
 
 > ### *Generative AI Statement*
